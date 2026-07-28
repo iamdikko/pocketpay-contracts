@@ -56,17 +56,17 @@ Closes #<!-- issue number -->
 
 ## Commands Run
 
-<!-- Paste the commands you ran locally and confirm each passed. -->
+<!-- Prefer `make verify` (format, Clippy, workspace tests, release WASM build).
+     Paste the command output summary, or list the individual checks below. -->
 
 ```
-cargo fmt --check
-cargo clippy --tests -- -D warnings
-cargo test --workspace
+make verify
 ```
 
-- [ ] `cargo fmt --check` — passed
-- [ ] `cargo clippy --tests -- -D warnings` — passed
-- [ ] `cargo test --workspace` — passed
+- [ ] `make verify` — passed
+- [ ] (or individually) `cargo fmt --check` — passed
+- [ ] (or individually) `cargo clippy --tests -- -D warnings` — passed
+- [ ] (or individually) `cargo test --workspace` — passed
 
 ---
 
@@ -80,23 +80,11 @@ cargo test --workspace
 
 ## Traceability Table
 
-<!-- Every PR that references an issue with acceptance criteria MUST include a
-     completed traceability table. This table maps each acceptance criterion from
-     the linked issue to the functions, tests, and edge cases that satisfy it.
+<!-- Map every acceptance criterion from the linked issue to the contract functions, tests,
+     and edge cases that satisfy it. See docs/traceability-table.md for the full guide.
 
-     HOW TO FILL THIS IN:
-     1. Open the linked issue and list its acceptance criteria as AC-1, AC-2, etc.
-     2. For each criterion, identify the function(s) you changed, the test(s)
-        that prove it works, and the edge cases you covered.
-     3. Set Status to one of: ✅ Met, ⚠️ Partial (with explanation and follow-up
-        issue link), or ❌ Not Met (with justification and follow-up issue link).
-     4. A PR with any ❌ rows should not be merged without maintainer approval.
-
-     For documentation-only PRs with no acceptance criteria, replace the table
-     below with: "No acceptance criteria — documentation-only change."
-
-     Full guide: docs/traceability-table.md
-     Review guidance: docs/traceability-table.md#review-guidance
+     For documentation-only PRs with no acceptance criteria, replace the table below with:
+     "No acceptance criteria — documentation-only change."
 
      Example row (delete this comment block before submitting):
 

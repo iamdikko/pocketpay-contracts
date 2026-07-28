@@ -230,7 +230,6 @@ as a structured review checklist during PR review.
 ```
 
 ---
-
 ## Cross-references
 
 - [PR Template](../.github/PULL_REQUEST_TEMPLATE.md) — the traceability table
