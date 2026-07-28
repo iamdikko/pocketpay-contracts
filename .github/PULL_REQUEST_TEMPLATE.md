@@ -78,11 +78,31 @@ cargo test --workspace
 
 ---
 
-## Acceptance Criteria Coverage
+## Traceability Table
 
-<!-- Reference the acceptance criteria from the linked issue and confirm each one is met.
-     Delete this section for straightforward bug fixes with no separate acceptance criteria. -->
+<!-- Every PR that references an issue with acceptance criteria MUST include a
+     completed traceability table. This table maps each acceptance criterion from
+     the linked issue to the functions, tests, and edge cases that satisfy it.
 
-| Criterion | Met? | Notes |
-|---|---|---|
-| | | |
+     HOW TO FILL THIS IN:
+     1. Open the linked issue and list its acceptance criteria as AC-1, AC-2, etc.
+     2. For each criterion, identify the function(s) you changed, the test(s)
+        that prove it works, and the edge cases you covered.
+     3. Set Status to one of: ✅ Met, ⚠️ Partial (with explanation and follow-up
+        issue link), or ❌ Not Met (with justification and follow-up issue link).
+     4. A PR with any ❌ rows should not be merged without maintainer approval.
+
+     For documentation-only PRs with no acceptance criteria, replace the table
+     below with: "No acceptance criteria — documentation-only change."
+
+     Full guide: docs/traceability-table.md
+     Review guidance: docs/traceability-table.md#review-guidance
+
+     Example row (delete this comment block before submitting):
+
+     | AC-1 | `extend_lock` rejects extensions exceeding `MaxLockDurationSecs` | `extend_lock` | `test_extend_lock_exceeds_max_duration` (`src/test/lock_extension.rs`) | Extension exactly at max (accepted); 1s over max (rejected) | ✅ Met |
+-->
+
+| Criterion ID | Criterion Text | Changed Function(s) | Test(s) | Edge Cases Covered | Status |
+|---|---|---|---|---|---|
+| | | | | | |

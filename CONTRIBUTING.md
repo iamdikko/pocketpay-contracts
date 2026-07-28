@@ -98,6 +98,7 @@ Every pull request must fill in the **[PR template](.github/PULL_REQUEST_TEMPLAT
 - **Issue reference** — a `Closes #N` line linking to the issue being resolved.
 - **Contract functions changed** — a table listing every function added, modified, or removed (write "none" for documentation-only PRs).
 - **Tests added or updated** — names and file paths of new or changed tests, with checkboxes confirming happy-path, failure, and boundary coverage.
+- **Traceability table** — a table mapping every acceptance criterion from the linked issue to the changed functions, tests, and edge cases that satisfy it. See [`docs/traceability-table.md`](docs/traceability-table.md) for the full format, worked examples, and review guidance. Write "No acceptance criteria — documentation-only change" for PRs without acceptance criteria.
 - **Security considerations** — a plain-language description of security impact plus the per-section security checklist for any PR that touches contract logic (see `docs/security-checklist.md`).
 - **Commands run** — confirmation that `cargo fmt --check`, `cargo clippy --tests -- -D warnings`, and `cargo test --workspace` all pass locally.
 - **CI status** — all CI checks green before requesting review.
